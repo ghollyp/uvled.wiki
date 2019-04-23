@@ -6,17 +6,21 @@ Unfortunately none of the available LED matrices was ultraviolet, so I soldered 
  
 ![Test Matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-test-matrix-800.jpg)
 
-After testing several 5mm and 3mm UV LEDs from ebay/aliexpress I have asked my friend to design first revision of 16x16 LEDs matrix for me.
+After testing several types of 5mm and 3mm UV LEDs from ebay/aliexpress I have asked my friend to design first revision of 16x16 LEDs matrix for me.
 
 ## 16x16 matrix
 ![16x16 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-16x16-matrix-800.jpg)
 
 The PCB is made for 256 3mm LEDs with pitch 5mm and consists of 4 chained MAX7219 chips each driving 64 diodes. I have tested following diodes so far:
-* 3mm Round LEDs with wavelength 390-395nm and beam angle 20 degrees from [ebay](https://www.ebay.com/itm/291473478140)
-* 3mm Flat top LEDs with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/162953958920)
+* 3mm Round UV LED with wavelength 390-395nm and beam angle 20 degrees from [ebay](https://www.ebay.com/itm/291473478140)
+* 3mm Flat top UV LED with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/162953958920)
 
 ## 8x8 matrix
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-8x8-matrix-800.jpg)
+
+PCB is made for 64 5mm LEDs with 7.62mm (300mil) pitch. Tested diodes
+* 5mm Round UV LED with wavelength 390-395nm from [ebay](https://www.ebay.com/itm/400985315501)
+* 5mm Straw hat UV LED with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/291739178883)
 
 ## 1x64 line 3mm pitch
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-30-800.jpg)
