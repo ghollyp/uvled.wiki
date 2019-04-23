@@ -15,3 +15,5 @@ The process is based on light sensitivity of ferric salts, namely [Potassium fer
 
 The sensitizer solution is obtained by mixing **Solution A** with **Solution B** in **1:1** ratio. It can be applied on any receptive surface as paper or fabric and let dry in dark place. 
 The foam brush is used to apply thin and even coating of sensitizer on watercolor paper.
+
+![Cyanotype coated paper](https://github.com/ghollyp/uvled/wiki/pictures/cyanotype-paper.jpg)
