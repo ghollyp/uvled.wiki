@@ -1,0 +1,17 @@
+Cyanotype is a photographic printing process discovered by [John Herschel](https://en.wikipedia.org/wiki/John_Herschel) in 1842 as an easy and cheap way to copy his notes. The process was used to reproduce
+technical, engineering and architectural drawings and diagrams. The copies are called [blueprints](https://en.wikipedia.org/wiki/Blueprint) even today. Many photographers, for example [Anna Atkins](https://en.wikipedia.org/wiki/Anna_Atkins), 
+also used cyanotype to create [photograms](https://en.wikipedia.org/wiki/Photogram) and large format [contact prints](https://en.wikipedia.org/wiki/Contact_print).
+The process is based on light sensitivity of ferric salts, namely [Potassium ferricyanide](https://en.wikipedia.org/wiki/Potassium_ferricyanide) and [Ammonium ferric citrate](https://en.wikipedia.org/wiki/Ammonium_ferric_citrate). 
+### The recipe
+| Stock solution A        |        |
+|-------------------------|--------|
+| Distilled water         | 100 ml |
+| Ammonium ferric citrate | 25 g   |
+
+| Stock solution B        |        |
+|-------------------------|--------|
+| Distilled water         | 100 ml |
+| Potassium ferricyanide  | 10 g   |
+
+The sensitizer solution is obtained by mixing **Solution A** with **Solution B** in **1:1** ratio. It can be applied on any receptive surface as paper or fabric and let dry in dark place. 
+The foam brush is used to apply thin and even coating of sensitizer on watercolor paper.
