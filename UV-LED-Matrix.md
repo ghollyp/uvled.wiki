@@ -18,18 +18,27 @@ The PCB is made for 256 3mm LEDs with pitch 5mm and consists of 4 chained MAX721
 ## 8x8 matrix
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-8x8-matrix-800.jpg)
 
-PCB is made for 64 5mm LEDs with 7.62mm (300mil) pitch. Tested diodes
+PCB is made for 64 5mm LEDs with 7.62mm (300mil) pitch. Tested diodes:
 * 5mm Round UV LED with wavelength 390-395nm from [ebay](https://www.ebay.com/itm/400985315501)
 * 5mm Straw hat UV LED with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/291739178883)
 
 ## 1x64 line 3mm pitch
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-30-800.jpg)
 
+PCB is made for 64 LEDS with rectangular 2x4mm base and 3mm pitch in one line. Tested diodes:
+* 2mm Round top, 2x3.9mm base UV LED with 400nm wavelength and 30 degree beam angle from [ebay](https://www.ebay.com/itm/201501845986)
+* 2x3x4mm Rectangular UV LED with 390-400nm wavelength and 30 degree beam angle from [ebay](https://www.ebay.com/itm/201700236892)
+
 ## 1x64 line 2.54mm pitch
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-254-800.jpg)
 
+PCB is made for 64 LEDS with rectangular 2x4mm base and 2.54mm (100mil) pitch in one line. Tested diodes are same as above.
+
 ## 1x64 line 2.54mm pitch SMD 0805
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-254-0805-800.jpg)
+
+PCB is made for 64 0805 SMD LEDs with 2.54mm (100mil) pitch in one line. Tested diodes are same as above. Diodes tested:
+* 0805 UV LED 390-410nm wavelength from [aliexpress](https://www.aliexpress.com/item/100pcs-LOT-SMD-SMT-UV-Purple-0805-Super-bright-LED-lamp-light-2-0-1-2/32363623540.html)
 
 
 
