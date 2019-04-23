@@ -1,8 +1,8 @@
-Inspiration came from cheap 8x8 [LED matrix modules](https://www.youtube.com/watch?v=OZ-DK4ELhU0) driven by [MAX7219](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf). One MAX7219 chip can drive 64 individual LEDs and multiple chips can be daisy-chained together to create bigger matrix. 4-wire SPI interface connects the chip to the microprocessor (Raspberry Pi in my case). Wiring the matrix is quite simple.
+The inspiration to use UV LED matrix to make caynotype patterns came from the cheap 8x8 [LED matrix modules](https://www.youtube.com/watch?v=OZ-DK4ELhU0) driven by [MAX7219](https://datasheets.maximintegrated.com/en/ds/MAX7219-MAX7221.pdf). One MAX7219 chip can drive 64 individual LEDs and multiple chips can be daisy-chained together to create bigger matrix. 4-wire SPI interface connects the chip to the microprocessor (Raspberry Pi in my case). Wiring the matrix is quite simple.
 
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/led-matrix5mm-rev0-sch-800.png)
 
-Unfortunately none of the available LED matrices was ultraviolet, so I soldered some test matrices on universal PCB to proof the concept that the UV LEDs will expose the cyanotype paper.
+Unfortunately none of the available LED matrices was ultraviolet, so I soldered some test matrices on universal PCBs to proof the concept that the UV LEDs will expose the cyanotype paper.
  
 ![Test Matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-test-matrix-800.jpg)
 
@@ -10,6 +10,10 @@ After testing several 5mm and 3mm UV LEDs from ebay/aliexpress I have asked my f
 
 ## 16x16 matrix
 ![16x16 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-16x16-matrix-800.jpg)
+
+The PCB is made for 256 3mm LEDs with pitch 5mm and consists of 4 chained MAX7219 chips each driving 64 diodes. I have tested following diodes so far:
+* 3mm Round LEDs with wavelength 390-395nm and beam angle 20 degrees from [ebay](https://www.ebay.com/itm/291473478140)
+* 3mm Flat top LEDs with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/162953958920)
 
 ## 8x8 matrix
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-8x8-matrix-800.jpg)
