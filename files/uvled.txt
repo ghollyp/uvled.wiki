@@ -1,0 +1,117 @@
+uvled, version 1.50.732
+
+usage: uvled.exe [options] [filename]
+
+	filename              bitmap/font filename in png/mbm/c64 format
+
+options:
+	-f= , --font=         built-in font number, from 0 (default) to 60, ? for list
+
+	-lf , --load          load font from a .png bitmap/.64c commodore 64 font/.fnt pc font/.mbm file
+	-sf , --save          save loaded/converted font to .mbm file
+	-ew=, --ewidth=       load font entry width (default is 8)
+	-eh=, --eheight=      load font entry height (default is 16)
+	-fe=                  load font first entry (default is 0)
+	-nc=                  load font code for char '0' (default is 48 0x30)
+	-uc=                  load font code for char 'A' (default is 65 0x41)
+	-lc=                  load font code for char 'a' (default is 97 0x61)
+	-pt=                  load from .png treshold (default is 127 0x7F)
+	-pi                   load from .png invert
+	-pg=                  load from .png convert gray from 0 red, 1 green, 2 blue, 3 average, 4 weighted sum (default)
+	-dt                   don't translate alpha numeric characters
+	-rfl, --rfccw         rotate built-in font 90 degrees left (ccw)
+	-rfr, --rfcw          rotate built-in font 90 degrees right (cw)
+	-fm=                  font magnify factor XY decimal, X width multiplier, Y height multiplier (default is 22 for width*2, height*2)
+	-ml=                  add margin from left in pixels (default is 0)
+	-mt=                  add margin from top in pixels (default is 0)
+	-mr=                  add margin from right in pixels (default is 0)
+	-mb=                  add margin from bottom in pixels (default is 0)
+
+	-be , --bmp-exp       bitmap exposure (from png file/created) see bmp
+	-bc , --bmp-cr        bitmap create (as .png) from text/font/fill (without exposure)
+	-bw=, --bwidth=       bitmap width in pixels (default is panel/grbl width)
+	-bh=, --bheight=      bitmap height in pixels (default is panel/grbl height)
+	-bf=, --foreground=   bitmap foreground from 0 to 255 (default is 255 0xFF)
+	-bb=, --background=   bitmap background from 0 to 255 for solid fill (default is 0), from 256 to 266 for fill pattern, ? for list
+	-fo , --fill-only     fill background only, no text/font, panel width x panel height
+	-ff=, --fill-from=    fill (gradient/random) from value (default is 0)
+	-ft=, --fill-to=      fill (gradient/random) to (value-1) (default is 128 0x80)
+	-fp=, --fill-param=   additional fill parameter, for example count (default is 0)
+	-and, --and           and text to bitmap background
+	-aa                   'antialias' font edges (by default off)
+	-ad=                  antialias divider 2..4 (default is 2)
+	-af                   use all built-in fonts
+	-pf                   use proportional fonts
+	-32                   use height 32 fonts
+	-16                   use height 16 fonts
+	-14                   use height 14 fonts
+	-8                    use height 8 fonts
+	-pc , --ibmpc         use IBM PC fonts
+	-at , --atari         use Atari PC fonts
+	-c64, --commodore     use Commodore C64 fonts
+	-zx , --sinclair      use Sinclair fonts
+
+	-s= , --string=       string/text for exposure/bitmap, can use url enconding %00-%FF
+	-t= , --time=         exposure time in seconds (default is 60)
+	-bt=, --btime=        text background exposure time in seconds (default is 0)
+	-a= , --aim=          aim time in seconds (default is 5)
+	-eb=, --brightness=   exposure brightness 0..15 (default is 15)
+	-i  , --invert        invert exposure/text/font
+	-x=                   start exposure offset from x pixel / mm (default is 0)
+	-y=                   start exposure offset from y pixel / mm (default is 0)
+	-rol, --rotccw        rotate entire text 90 degrees left (ccw)
+	-ror, --rotcw         rotate entire text 90 degrees right (cw)
+
+	-r0 , --m16r0         16x16 matrix of 3mm leds rev0 (pw=16, ph=16, pw=80mm, ph=80mm, rr, rc), default
+	-r1 , --m16r1         16x16 matrix of 3mm leds rev1 (pw = 16, ph = 16, pw = 80mm, ph = 80mm)
+	-l25, --l64p254       1x64 line of 2mm leds 2.54mm pitch (pw = 1, ph = 64, pw = 2.54mm, ph = 162.56mm)
+	-l3 , --l64p3         1x64 line of 2mm leds 3mm pitch (pw = 1, ph = 64, pw = 3mm, ph = 192mm)
+	-l4 , --l64p4         1x64 line of 3mm leds 1mm pitch (pw = 1, ph = 64, pw = 4mm, ph = 162.56mm)
+	-m8                   8x8 matrix of 5mm leds 7.62mm pitch (pw = 8, ph = 8, pw = 60mm, ph = 60mm)
+	-pw=, --pwidth=       led panel width in pixels / mm (-pw=80mm) (default is 16/80mm)
+	-ph=, --pheight=      led panel height in pixels / mm (-ph=80mm) (default is 16/80mm)
+	-rc                   reverse column order within one device
+	-rr                   reverse row order within one device
+	-fh                   flip horizontal whole panel
+	-cf                   expose columns first (fipped N) default is rows first (Z)
+
+	-cs=                  spi bus chip select, 0 or 1 (default is 0)
+	-sp=, --speed=        spi bus speed in Hz, (default is 1 000 000)
+
+	-gs , --grbl-save     save grbl configuration to grbl.cfg
+	-gl , --grbl-load     load grbl configuratin from grbl.cfg
+	-gw=, --gwidth=       grbl gantry width (x limit), in mm
+	-gh=, --gheight=      grbl gantry height (y limit), in mm
+	-gx=, --grbl-x=       rapid move x coordinate, mm
+	-gy=, --grbl-y=       rapid move y coordinate, mm
+	-gf=, --grbl-f=       rapid move feedrate, mm/min
+	-gh , --grbl-home     run homing cycle
+	-gu , --grbl-unlock   kill alarm lock
+	-gr , --grbl-reset    soft reset
+	-gc , --grbl-circle   draw circle
+	-g? , --grbl-state    read grbl machine state
+	-gz , --grbl-zero     set machine zero for G54
+	-g0 , --grbl-x0y0     rapid move to x=0, y=0
+	-g  , --grbl          enable grbl for exposure
+
+	-sc , --scroll        scroll font/text/bitmap on the led panel
+	-pr=, --print=        print text/font to console with config string O[S][R][I][N]
+			      O - char for ones default 'O', S - space for zeros default '.', R - rulers, I - info, N - no CR/LF
+	-pr , --print         print text/font to console
+	-tst, --test          run device test, (fill and corners)
+	-sil, --silent        no bell/beep after exposure
+
+	-H  , --help          display verbose usage with fonts/fill patterns
+	-h                    display short usage without fonts/fill patterns
+	-?                    display short usage without fonts/fill patterns
+
+examples:
+	./uvled.out -b -af				generate all fonts to bitmaps (./png/font_??_*.png)
+	./uvled.out -pr -c64					print C64 fonts to files (./txt/font_??_*.txt)
+	./uvled.out -b					generate default font 0 to bitmap (./png/font_00_pf_8x16.png)
+	./uvled.out -bmp -s=Hello%20World! -font=1		create bitmap with text 'Hello World!' using font 1
+	./uvled.out -r0 -s=Hello -t=45			45 seconds exposure of text 'Hello' using default font 0 on 16x16 matrix
+	./uvled.out -pw=16 -pw=80mm -ph=16 -ph=80mm			defines 16x16 pixel panel of 80x80 mm
+	./uvled.out -lf space_invaders.png -ew=16 -eh=8 -sf -fe=0x30		load font from space_invaders.png, entry width = 16, entry height = 8, first entry = 0x30 (48), save as *.mbm
+	./uvled.out -fo -bw=80 -bh=64 -bb=264 -fp=200 -ff=64 -ft=255		create bitmap 80x64 with stars background, 200 random stars, from 64 to 255, save as .png
+
