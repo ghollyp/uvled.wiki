@@ -21,3 +21,5 @@ The LED matrix can be powered from separate 5V rail. However on later Raspberry 
 | CLK | SCLK   | GPIO21 | 40 | |
 | CS | CE0<BR>CE1<BR>CE2  | GPIO18<BR>GPIO17<BR>GPIO16 | 12<BR>11<BR>36 | /dev/spidev1.0<BR>/dev/spidev1.1<BR>/dev/spidev1.2 |
 
+# Software
+**uvled** is a simple command line tool to control MAX7219 based LED matrix modules connected to Raspberry Pi. 
