@@ -23,8 +23,9 @@ The LED matrix can be powered from separate 5V rail. However on later Raspberry 
 
 # Software
 **uvled** is a simple command line tool to control MAX7219 based LED matrix panels connected to Raspberry Pi. It requires spi_bcm2708 linux driver to access SPI bus. The application:
-* can do exposure of text or bitmap on LED panel for specified time
+* can do exposure of text or png bitmap on LED panel for specified time
 * can control grbl xy gantry to move the LED panel
+* create png bitmaps from fonts and text
 
 Please check uvled command line [syntax](https://github.com/ghollyp/uvled/wiki/files/uvled.txt).
 
