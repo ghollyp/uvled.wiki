@@ -26,4 +26,6 @@ The LED matrix can be powered from separate 5V rail. However on later Raspberry 
 * can do exposure of text or bitmap on LED panel for specified time
 * can control grbl xy gantry to move the LED panel
 
+Please check uvled command line [syntax](https://github.com/ghollyp/uvled/wiki/files/uvled.txt).
+
 The source code will be available on github after some required consolidation. 
