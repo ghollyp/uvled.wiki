@@ -2,7 +2,7 @@ The inspiration to use UV LED matrix to make caynotype patterns came from the ch
 
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/led-matrix5mm-rev0-sch-800.png)
 
-Unfortunately none of the available LED matrices was ultraviolet, so I soldered some test matrices on universal PCBs to proof the concept that the UV LEDs will expose the cyanotype paper.
+Unfortunately none of the available LED matrices was ultraviolet, so I soldered some test matrices on universal PCBs to proof the concept that the UV LEDs will expose the cyanotype paper. When using inexpensive LEDs from ebay you must expect that the quality vary. It is important to pick diodes with similar intensity if possible.
  
 ![Test Matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-test-matrix-800.jpg)
 
@@ -14,6 +14,7 @@ After testing several types of 5mm and 3mm UV LEDs from ebay/aliexpress I have a
 The PCB is made for 256 3mm LEDs with pitch 5mm and consists of 4 chained MAX7219 chips each driving 64 diodes. I have tested following diodes so far:
 * 3mm Round UV LED with wavelength 390-395nm and beam angle 20 degrees from [ebay](https://www.ebay.com/itm/291473478140)
 * 3mm Flat top UV LED with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/162953958920)
+In order to solder the diodes evenly, I have made 3d-printable [stenctil](https://github.com/ghollyp/uvled/blob/master/stl/uvled-16x16-matrix-stencil.stl).
 
 ## 8x8 matrix
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-8x8-matrix-800.jpg)
@@ -21,6 +22,7 @@ The PCB is made for 256 3mm LEDs with pitch 5mm and consists of 4 chained MAX721
 PCB is made for 64 5mm LEDs with 7.62mm (300mil) pitch. Tested diodes:
 * 5mm Round UV LED with wavelength 390-395nm from [ebay](https://www.ebay.com/itm/400985315501)
 * 5mm Straw hat UV LED with beam angle 120 degrees from [ebay](https://www.ebay.com/itm/291739178883)
+Solder [stencil](https://github.com/ghollyp/uvled/blob/master/stl/uvled-8x8-matrix-stencil.stl).
 
 ## 1x64 line 3mm pitch
 ![8x8 matrix](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-30-800.jpg)
@@ -39,6 +41,5 @@ PCB is made for 64 LEDS with rectangular 2x4mm base and 2.54mm (100mil) pitch in
 
 PCB is made for 64 0805 SMD LEDs with 2.54mm (100mil) pitch in one line. Tested diodes are same as above. Diodes tested:
 * 0805 UV LED 390-410nm wavelength from [aliexpress](https://www.aliexpress.com/item/100pcs-LOT-SMD-SMT-UV-Purple-0805-Super-bright-LED-lamp-light-2-0-1-2/32363623540.html)
-
 
 
