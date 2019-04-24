@@ -1,0 +1,1 @@
+The LED matrix is connected to the [Raspberry Pi](https://www.raspberrypi.org/) [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface) bus via [peripheral header](https://elinux.org/RPi_Low-level_peripherals). Depending on Raspberry Pi model you can use SPI0 or SPI1 device. 
