@@ -18,4 +18,7 @@ The foam brush is used to apply thin and even coating of sensitizer on watercolo
 
 ![Cyanotype coated paper](https://github.com/ghollyp/uvled/wiki/pictures/cyanotype-paper.jpg)
 
-After the exposure the picture is developed by rinsing under running water for a few minutes. Developed picture will darken after drying out after some time. Darkening can by accelerated by adding little bit of 3% [hydrogen peroxide](https://en.wikipedia.org/wiki/Hydrogen_peroxide).
+After the exposure the picture is developed by rinsing under running water for a few minutes. Developed picture will darken after drying out after some time. The darkening can be accelerated by adding little bit of 3% [hydrogen peroxide](https://en.wikipedia.org/wiki/Hydrogen_peroxide) to the developing water.
+
+Click [here](http://www.ntm.cz/historicke-fotograficke-techniky/cast-vii-kyanotypie) for more information about cyanotype in Czech language.
+
