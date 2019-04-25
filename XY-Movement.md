@@ -20,7 +20,7 @@ Here are I some other 3d-printable parts that I have made or modified:
 If you use original X-end-motor and X-end-idler parts you have to cut (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
 Yu will also need following parts:
-* 2x GT2-16 pulley ([16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/))
+* 2x GT2-16 pulley ([16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/32781681772.html))
 * 2x GT2-16 idler without teeth ([16TB3W6](https://www.aliexpress.com/item/10pcs-GT2-Idler-Timing-Pulley-16-20-Tooth-Wheel-Bore-3-5mm-Aluminium-Gear-Teeth-Width/32822906447.html))
 * GT2 [timing belt](https://www.aliexpress.com/item/5M-lot-PU-with-Steel-Core-GT2-Belt-Black-Color-2GT-Timing-Belt-6mm-Width-2M/32822761985.html)
 * 1x NEMA17 stepper motor [Microconn](http://www.microcon.cz/) SX17-1005LQCEF or equivalent
@@ -30,5 +30,5 @@ Yu will also need following parts:
 * M10 nuts and washers from local hardware store
 * 2x 8mm [Smooth Rods](https://www.aliexpress.com/item/Optical-Axis-300-320-330-350-390-400-500-mm-Smooth-Rods-8mm-Linear-Shaft-Rail/32816641684.html) for X axis (for example 300mm)
 * 4x M8 Threaded rods for Y axis (for example 430mm) from local hardware store
-* <
+* M8 nuts and washers from local hardware store
 
