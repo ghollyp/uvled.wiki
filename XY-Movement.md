@@ -57,4 +57,7 @@ To drive the stepper motors I use the popular CNC shield for Arduino UNO and A49
 * [Arduino UNO R3](https://www.aliexpress.com/item/high-quality-One-set-UNO-R3-CH340G-MEGA328P-for-Arduino-UNO-R3-NO-USB-CABLE/32697443734.html)
 * [CNC Shield V3](https://www.aliexpress.com/item/CNC-kit-for-arduino-CNC-Shield-V3/32829060574.html)
 * [A4988 Stepper Motor Driver](https://www.aliexpress.com/item/5pcs-3D-printer-Bigtree4988-stepper-motor-drive-Stepstick-MAX2A-with-heat-sink-compatible-with-A4988-support/32802244032.html)
-Follow the instructions online (for [example](http://www.zyltech.com/arduino-cnc-shield-instructions/)) how to set-up the CNC shield with Arduino UNO and connect the stepper motors. You will need to insert one A4988 stepstick per motor to the CNC shield. But before that put 3 jumpers beneath the stepstick PCB to configure microstepping to 1/16. It is very important to set current limit on each stepstick!. There are many guides on how to do that, for [example](https://youtu.be/89BHS9hfSUk). 
+
+Please follow the instructions online (for [example](http://www.zyltech.com/arduino-cnc-shield-instructions/)) how to set-up the CNC shield with Arduino UNO and connect the stepper motors. You will need to insert one A4988 stepstick per motor to the CNC shield. But before that put 3 jumpers beneath the stepstick PCB to configure microstepping to 1/16. It is very important to set current limit on each stepstick!. There are many guides on how to do that, for [example](https://youtu.be/89BHS9hfSUk). Connect the stepper motors and limit switches.
+
+# Software
