@@ -44,7 +44,7 @@ You will also need following parts:
 * Zipties for fastening Y smooth rods, linear bearings, Y endstops and cable management
 * Set off [brass M3 stand-offs](https://www.aliexpress.com/item/180Pcs-set-M3-L-6mm-Hex-Nut-Spacing-Screw-Brass-Threaded-Pillar-PCB-Motherboard-Standoff-Spacer/32847186020.html) to mount the PCB on the carriage depending on how far you want to have the leds from the surface.
 
-To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. 
+To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. With M10/M8 threaded rods construction I would recommend to build the gantry about 500 x 400 mm size max. 
 
 ## One axis
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
