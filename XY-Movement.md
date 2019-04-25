@@ -47,9 +47,8 @@ To put everything together I recommend to follow Prusa assembly instructions for
 
 ## One axis
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
-The 1x64 LEDs line panels require to move only in one axis. The construction is simpler. Y-carriage is made from wood with 3d-printed bearing holders. Here are the printed parts:
-* [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl)
-* [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl)
+The 1x64 LEDs line panels require to move only in one axis. The construction is more simple. Y-carriage is made from wood with 3d-printed bearing holders at both ends. Alternatively aluminium bearing [blocks](https://www.aliexpress.com/item/HOT-sale-1pc-SC8UU-SCS8UU-8mm-Linear-Ball-Bearing-Block-CNC-Router/32774422132.html) can be used as well. The smaller motor (SX17-1003LQCEF) is enough to move the carriage. Here are the 3d-printed parts:
+* [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl) or  [Y-bearing-holder-center](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder-center.stl)
 * [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-8mm.stl)
 
 # Electronics
