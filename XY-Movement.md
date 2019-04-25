@@ -19,7 +19,7 @@ Here are some other 3d-printable parts that I have made or modified:
 * [Y-motor-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-motor-2-support.stl)
 * [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-22mm.stl) (may be used instead of Y-belt-holder)
 
-If you use original X-end-motor and X-end-idler parts you have to cut (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
+If you use original X-end-motor and X-end-idler parts you have to cut off (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
 You will also need following parts:
 * 2x GT2-16 pulley ([16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/32781681772.html))
@@ -42,6 +42,7 @@ You will also need following parts:
 * M2x12 screws for X-endstop switch
 * 7x [LM8UU](https://www.aliexpress.com/item/Free-shipping-LM8UU-Linear-Bushing-8mm-CNC-Linear-Bearings-10pcs-lot/32317938156.html) linear bearings
 * Zipties for fastening Y smooth rods, linear bearings, Y endstops and cable management
+* Set off [brass M3 stand-offs](https://www.aliexpress.com/item/180Pcs-set-M3-L-6mm-Hex-Nut-Spacing-Screw-Brass-Threaded-Pillar-PCB-Motherboard-Standoff-Spacer/32847186020.html) to mount the PCB on the carriage depending on how far you want to have the leds from the surface.
 
 To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. 
 
