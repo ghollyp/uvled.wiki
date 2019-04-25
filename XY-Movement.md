@@ -1,3 +1,4 @@
+# Mechanics
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-xy-gantry-4-800.jpg)
 
 In order to precisely position the LED matrix panel on the paper I have built simple XY gantry. Mechanics is based on [Original Prusa i3 MK2](https://manual.prusa3d.com/c/Original_Prusa_i3_MK2_kit_assembly) printer [Y](https://manual.prusa3d.com/Guide/2.+Y-axis+assembly/104?lang=en) and [X](https://manual.prusa3d.com/Guide/3.+X-axis+assembly/105?lang=en) axis combined together.  
@@ -8,7 +9,7 @@ You will need following original Prusa [parts](https://www.prusa3d.com/downloads
 * X-end-motor
 * X-end-idler
 
-Here are I some other 3d-printable parts that I have made or modified:
+Here are some other 3d-printable parts that I have made or modified:
 * Modified Prusa [X-end-motor](https://github.com/ghollyp/uvled/blob/master/stl/prusa-x-end-motor-mod.stl) (without rings around trapezoid rod)
 * Modified Prusa [X-end-idler](https://github.com/ghollyp/uvled/blob/master/stl/prusa-x-end-idler-mod.stl) (without rings around trapezoid rod)
 * 8x8 LED matrix [X-carriage](https://github.com/ghollyp/uvled/blob/master/stl/uvled-8x8-matrix-x-carriage.stl)
@@ -19,7 +20,7 @@ Here are I some other 3d-printable parts that I have made or modified:
 
 If you use original X-end-motor and X-end-idler parts you have to cut (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
-Yu will also need following parts:
+You will also need following parts:
 * 2x GT2-16 pulley ([16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/32781681772.html))
 * 2x GT2-16 idler without teeth ([16TB3W6](https://www.aliexpress.com/item/10pcs-GT2-Idler-Timing-Pulley-16-20-Tooth-Wheel-Bore-3-5mm-Aluminium-Gear-Teeth-Width/32822906447.html))
 * GT2 [timing belt](https://www.aliexpress.com/item/5M-lot-PU-with-Steel-Core-GT2-Belt-Black-Color-2GT-Timing-Belt-6mm-Width-2M/32822761985.html)
@@ -31,4 +32,14 @@ Yu will also need following parts:
 * 2x 8mm [Smooth Rods](https://www.aliexpress.com/item/Optical-Axis-300-320-330-350-390-400-500-mm-Smooth-Rods-8mm-Linear-Shaft-Rail/32816641684.html) for X axis (for example 300mm)
 * 4x M8 Threaded rods for Y axis (for example 430mm) from local hardware store
 * M8 nuts and washers from local hardware store
+* 1x M3x25 screw, 2x M3w washer, 1x M3nN for Y-idler
+* 3x M3x10 screw for Y-motor
+* 2x M3nS square nuts and 2x M3x10 screws for X axis tension adjustment
+* 1x M3x18 screw and 1x M3nN lock nut for X-idler
+* 3x M3x18 screw for X-motor
+* 3x Limit [switch](https://www.ebay.com/itm/361502769882) for X and Y endstops
+* M2x12 screws for X-endstop switch
+* 7x [LM8UU](https://www.aliexpress.com/item/Free-shipping-LM8UU-Linear-Bushing-8mm-CNC-Linear-Bearings-10pcs-lot/32317938156.html) linear bearings
+* Zipties for fastening Y smooth rods, linear bearings, Y endstops
 
+# Electronics
