@@ -22,8 +22,8 @@ Here are some other 3d-printable parts that I have made or modified:
 If you use original X-end-motor and X-end-idler parts you have to cut off (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
 You will also need following parts:
-* 2x GT2-16 pulley ([16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/32781681772.html))
-* 2x GT2-16 idler without teeth ([16TB3W6](https://www.aliexpress.com/item/10pcs-GT2-Idler-Timing-Pulley-16-20-Tooth-Wheel-Bore-3-5mm-Aluminium-Gear-Teeth-Width/32822906447.html))
+* 2x GT2-20 pulley or GT2-16 for higher precision ([20TB5W6 or 16TB5W6](https://www.aliexpress.com/item/1pcs-lot-3D-Printer-Parts-Accessory-GT2-20teeth-20-teeth-Bore-5mm-Timing-Alumium-Pulley/32781681772.html))
+* 2x GT2-20 idler or GT2-16 without teeth ([20TB3W6 or 16TB3W6](https://www.aliexpress.com/item/10pcs-GT2-Idler-Timing-Pulley-16-20-Tooth-Wheel-Bore-3-5mm-Aluminium-Gear-Teeth-Width/32822906447.html))
 * GT2 [timing belt](https://www.aliexpress.com/item/5M-lot-PU-with-Steel-Core-GT2-Belt-Black-Color-2GT-Timing-Belt-6mm-Width-2M/32822761985.html)
 * 1x NEMA17 stepper motor [Microcon](http://www.microcon.cz/) SX17-1005LQCEF or [similar](https://www.aliexpress.com/item/Free-Shipping-3D-printer-4-lead-Nema17-Stepper-Motor-42-motor-Nema-17-motor-42BYGH-1/32731011645.html)
 * 1x NEMA17 stepper motor [Microcon](http://www.microcon.cz/) SX17-1003LQCEF or [similar](https://www.aliexpress.com/item/Free-shipping-17HS2408S-4-lead-Nema-17-Stepper-Motor-42-motor-42BYGH-0-6A-CE-ROSH/32820470484.html)
@@ -44,7 +44,7 @@ You will also need following parts:
 * Zipties for fastening Y smooth rods, linear bearings, Y endstops and cable management
 * Set off [brass M3 stand-offs](https://www.aliexpress.com/item/180Pcs-set-M3-L-6mm-Hex-Nut-Spacing-Screw-Brass-Threaded-Pillar-PCB-Motherboard-Standoff-Spacer/32847186020.html) to mount the PCB on the carriage depending on how far you want to have the leds from the surface.
 
-To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. With M10/M8 threaded rods construction I would recommend to build the gantry about 500 x 400 mm size max. 
+To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. To keep the construction rigid I would recommend to limit the gantry size to about 500x400 mm using M10/M8 threaded rods and printed Y-axis-corners. For bigger dimensions I would go for [2020 aluminium profile](https://www.aliexpress.com/item/CNC-3D-Printer-Parts-4pcs-lot-European-Standard-Anodized-V-Slot-Linear-Rail-Aluminum-Profile-Extrusion/32813616949.html) frame.
 
 ## One axis
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
@@ -53,3 +53,7 @@ The 1x64 LEDs line panels require to move only in one axis. The construction is 
 * [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-8mm.stl)
 
 # Electronics
+To drive the stepper motors I use popular CNC shield to Arduino UNO and A4988 stepsticks. For example:
+* [Arduino UNO R3](https://www.aliexpress.com/item/high-quality-One-set-UNO-R3-CH340G-MEGA328P-for-Arduino-UNO-R3-NO-USB-CABLE/32697443734.html)
+* [CNC Shield V3](https://www.aliexpress.com/item/CNC-kit-for-arduino-CNC-Shield-V3/32829060574.html)
+* [A4988 Stepper Motor Driver](https://www.aliexpress.com/item/5pcs-3D-printer-Bigtree4988-stepper-motor-drive-Stepstick-MAX2A-with-heat-sink-compatible-with-A4988-support/32802244032.html)
