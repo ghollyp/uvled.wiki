@@ -17,7 +17,7 @@ Here are some other 3d-printable parts that I have made or modified:
 * 16x16 LED matrix [X-carriage](https://github.com/ghollyp/uvled/blob/master/stl/uvled-16x16-matrix-x-carriage.stl)
 * Ziptie [Y-limit-switch-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-limit-switch-ziptie.stl)
 * [Y-motor-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-motor-2-support.stl)
-* Y-belt-clamp (may be used instead of Y-belt-holder)
+* [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-22mm.stl) (may be used instead of Y-belt-holder)
 
 If you use original X-end-motor and X-end-idler parts you have to cut (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
@@ -47,5 +47,9 @@ To put everything together I recommend to follow Prusa assembly instructions for
 
 ## One axis
 ![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
+The 1x64 LEDs line panels require to move only in one axis. The construction is simpler. Y-carriage is made from wood with 3d-printed bearing holders. Here are the printed parts:
+* [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl)
+* [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl)
+* [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-8mm.stl)
 
 # Electronics
