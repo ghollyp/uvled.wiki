@@ -107,6 +107,17 @@ Save config.h, compile the sketch and upload to Arduino. When everything is ok y
 
 ## Configuration
 Please follow the [configuration](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration) guide. The important settings to change are following:
-|Setting|Description|
-|-------|-----------|
-|$3 | [Direction port invert, mask](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#3--direction-port-invert-mask)|
+
+|Setting|Description, type|
+|-|-|
+|$3|[Direction port invert, mask](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#3--direction-port-invert-mask)|
+|$20|[Soft limits, boolean](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#20---soft-limits-boolean)|
+|$21|[Hard limits, boolean](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#21---hard-limits-boolean)|
+|$23|[Homing dir invert, mask](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#23---homing-dir-invert-mask)|
+|$25|[Homing seek, mm/min](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#25---homing-seek-mmmin)|
+|$100|[X steps/mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#100-101-and-102--xyz-stepsmm)|
+|$101|[Y steps/mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#100-101-and-102--xyz-stepsmm)|
+|$110|[X Max rate, mm/min](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#110-111-and-112--xyz-max-rate-mmmin)|
+|$111|[Y Max rate, mm/min](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#110-111-and-112--xyz-max-rate-mmmin)|
+|$130|[X Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
+|$131|[Y Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
