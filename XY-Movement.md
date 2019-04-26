@@ -66,7 +66,7 @@ Please follow the instructions online (for example [here](http://www.zyltech.com
 ## Changes in config.h
 We will need to make two compile-time configuration changes in the grbl source code. Make sure that you **do the changes in the Arduino library folder**.
 
-### First
+### First change
 Uncomment line:
 ```c
 // #define HOMING_FORCE_SET_ORIGIN // Uncomment to enable.
@@ -76,7 +76,7 @@ to look like this:
 #define HOMING_FORCE_SET_ORIGIN // Uncomment to enable.
 ```
 
-### Second
+### Second change
 Comment lines
 ```c
 #define HOMING_CYCLE_0 (1<<Z_AXIS)                // REQUIRED: First move Z to clear workspace.
@@ -104,4 +104,9 @@ to look like this:
 #define HOMING_CYCLE_0 (1<<X_AXIS)  // COREXY COMPATIBLE: First home X
 ```
 Save config.h, compile the sketch and upload to Arduino. When everything is ok you are ready to configure grbl for your machine.
+
 ## Configuration
+Please follow the [configuration](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration) guide. The important settings to change are following:
+|Setting|Description|
+|-------|-----------|
+|$3 | [Direction port invert, mask](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#3--direction-port-invert-mask)|
