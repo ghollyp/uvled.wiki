@@ -60,6 +60,46 @@ To drive the stepper motors I use the popular [CNC shield](https://blog.protonee
 
 Please follow the instructions online (for example [here](http://www.zyltech.com/arduino-cnc-shield-instructions/) or [here](https://www.youtube.com/watch?v=kcz1ygh20c0)) how to set-up the CNC shield with Arduino UNO and connect the stepper motors. You will need to insert one A4988 stepstick per motor to the CNC shield. But before that put 3 jumpers beneath the stepstick PCB to configure microstepping to 1/16. It is very important to set current limit on each stepstick!. There are many guides online how to do that, for [example](https://youtu.be/89BHS9hfSUk). Connect the stepper motors and limit switches.
 
-# grbl
-[Grbl](https://github.com/gnea/grbl/wiki) is free open source firmware for [ATmega328](https://www.microchip.com/wwwproducts/en/ATmega328) Arduino boards that translates [gcode](https://en.wikipedia.org/wiki/G-code) on the serial input to signals that control stepper motor drivers. Please follow the installation [instructions](https://github.com/gnea/grbl/wiki/Compiling-Grbl) via Arduino IDE.
+# Grbl
+[Grbl](https://github.com/gnea/grbl/wiki) is free open source firmware for [ATmega328](https://www.microchip.com/wwwproducts/en/ATmega328) Arduino boards that translates [gcode](https://en.wikipedia.org/wiki/G-code) on the serial input to signals that control stepper motor drivers. Please follow the compilation [instructions](https://github.com/gnea/grbl/wiki/Compiling-Grbl) via Arduino IDE. 
 
+## Changes in config.h
+We will need to make two compile-time configuration changes in the grbl source code. Make sure that you **do the changes in the Arduino library folder**.
+
+### First
+Uncomment line:
+```c
+// #define HOMING_FORCE_SET_ORIGIN // Uncomment to enable.
+```
+to look like this:
+```c
+#define HOMING_FORCE_SET_ORIGIN // Uncomment to enable.
+```
+
+### Second
+Comment lines
+```c
+#define HOMING_CYCLE_0 (1<<Z_AXIS)                // REQUIRED: First move Z to clear workspace.
+#define HOMING_CYCLE_1 ((1<<X_AXIS)|(1<<Y_AXIS))  // OPTIONAL: Then move X,Y at the same time.
+```
+to look like this:
+```c
+// #define HOMING_CYCLE_0 (1<<Z_AXIS)                // REQUIRED: First move Z to clear workspace.
+// #define HOMING_CYCLE_1 ((1<<X_AXIS)|(1<<Y_AXIS))  // OPTIONAL: Then move X,Y at the same time.
+```
+then for two axis machine uncomment line:
+```c
+// #define HOMING_CYCLE_0 ((1<<X_AXIS)|(1<<Y_AXIS))  // NOT COMPATIBLE WITH COREXY: Homes both X-Y in one cycle.
+```
+to look like this:
+```c
+#define HOMING_CYCLE_0 ((1<<X_AXIS)|(1<<Y_AXIS))  // NOT COMPATIBLE WITH COREXY: Homes both X-Y in one cycle.
+```
+or for one axis machine uncomment line:
+```c
+// #define HOMING_CYCLE_0 (1<<X_AXIS)  // COREXY COMPATIBLE: First home X
+```
+to look like this:
+```c
+#define HOMING_CYCLE_0 (1<<X_AXIS)  // COREXY COMPATIBLE: First home X
+```
