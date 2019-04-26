@@ -103,3 +103,5 @@ to look like this:
 ```c
 #define HOMING_CYCLE_0 (1<<X_AXIS)  // COREXY COMPATIBLE: First home X
 ```
+Save config.h, compile the sketch and upload to Arduino. When everything is ok you are ready to configure grbl for your machine.
+## Configuration
