@@ -1,6 +1,6 @@
 # Mechanics
 ## Two axis
-![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-xy-gantry-4-800.jpg)
+![XY Gantry](https://github.com/ghollyp/uvled/wiki/pictures/uvled-xy-gantry-4-800.jpg)
 
 In order to precisely position the LED matrix panel on the paper I have built simple XY gantry. Mechanics is based on [Original Prusa i3 MK2](https://manual.prusa3d.com/c/Original_Prusa_i3_MK2_kit_assembly) printer [Y](https://manual.prusa3d.com/Guide/2.+Y-axis+assembly/104?lang=en) and [X](https://manual.prusa3d.com/Guide/3.+X-axis+assembly/105?lang=en) axis combined together.  
 You will need following original Prusa [parts](https://www.prusa3d.com/downloads/others/prusai3_mk2_stl.zip):
@@ -47,7 +47,7 @@ You will also need following parts:
 To put everything together I recommend to follow Prusa assembly instructions for Y and X axis, they are really well made. To keep the construction rigid I would recommend to limit the gantry size to about 500x400 mm using M10/M8 threaded rods and printed Y-axis-corners. For bigger dimensions I would go for [2020 aluminium profile](https://www.aliexpress.com/item/CNC-3D-Printer-Parts-4pcs-lot-European-Standard-Anodized-V-Slot-Linear-Rail-Aluminum-Profile-Extrusion/32813616949.html) frame.
 
 ## One axis
-![MAX7219 LED Matrix Schematics](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
+![X Gantry](https://github.com/ghollyp/uvled/wiki/pictures/uvled-x-gantry-800.jpg)
 The 1x64 LEDs line panels require to move only in one axis. The construction is more simple. Y-carriage is made from wood with 3d-printed bearing holders at both ends. Alternatively aluminium bearing [blocks](https://www.aliexpress.com/item/HOT-sale-1pc-SC8UU-SCS8UU-8mm-Linear-Ball-Bearing-Block-CNC-Router/32774422132.html) can be used as well. The smaller motor (SX17-1003LQCEF) is enough to move the carriage. Here are the 3d-printed parts:
 * [Y-bearing-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder.stl) or  [Y-bearing-holder-center](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-bearing-holder-center.stl)
 * [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-8mm.stl)
@@ -61,7 +61,7 @@ To drive the stepper motors I use the popular [CNC shield](https://blog.protonee
 Please follow the instructions online (for example [here](http://www.zyltech.com/arduino-cnc-shield-instructions/) or [here](https://www.youtube.com/watch?v=kcz1ygh20c0)) how to set-up the CNC shield with Arduino UNO and connect the stepper motors. You will need to insert one A4988 stepstick per motor to the CNC shield. But before that put 3 jumpers beneath the stepstick PCB to configure microstepping to 1/16. It is very important to set current limit on each stepstick!. There are many guides online how to do that, for [example](https://youtu.be/89BHS9hfSUk). Connect the stepper motors and limit switches.
 
 # Grbl
-[Grbl](https://github.com/gnea/grbl/wiki) is free open source firmware for [ATmega328](https://www.microchip.com/wwwproducts/en/ATmega328) Arduino boards that translates [gcode](https://en.wikipedia.org/wiki/G-code) on the serial input to signals that control stepper motor drivers. Please follow the compilation [instructions](https://github.com/gnea/grbl/wiki/Compiling-Grbl) via [Arduino IDE](https://www.arduino.cc/en/Main/Software). 
+[Grbl](https://github.com/gnea/grbl/wiki) is free open source firmware for [ATmega328](https://www.microchip.com/wwwproducts/en/ATmega328) Arduino boards that translates [gcode](https://en.wikipedia.org/wiki/G-code) on the serial input to signals that control stepper motor drivers. Please follow the [compilation](https://github.com/gnea/grbl/wiki/Compiling-Grbl) instructions via [Arduino IDE](https://www.arduino.cc/en/Main/Software). 
 
 ## Changes in config.h
 We will need to make two compile-time configuration changes in the grbl source code. Make sure that you **do the changes in the Arduino library folder**.
@@ -122,4 +122,16 @@ Please follow the [configuration](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Co
 |$130|[X Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
 |$131|[Y Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
 
-[pictures](https://github.com/ghollyp/uvled/wiki/pictures/)
+# More pictures
+![IMG_3448](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3448.jpg)
+![IMG_3450](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3450.jpg)
+![IMG_3455](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3455.jpg)
+![IMG_3458](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3458.jpg)
+![IMG_3464](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3464.jpg)
+![IMG_3466](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3466.jpg)
+![IMG_3473](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3473.jpg)
+![IMG_3484](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3484.jpg)
+![IMG_3489](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3489.jpg)
+![IMG_3492](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3492.jpg)
+![IMG_3500](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3500.jpg)
+![IMG_3510](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3510.jpg)
