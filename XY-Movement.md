@@ -122,7 +122,7 @@ Please follow the [configuration](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Co
 |$130|[X Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
 |$131|[Y Max travel, mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#130-131-132--xyz-max-travel-mm)|
 
-The most important thing to set is [X/Y steps per mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#100-101-and-102--xyz-stepsmm). To calculete the correct value please use the [Prusa RepRap Calculator](https://blog.prusaprinters.org/calculator/#steppermotors). Enter the pulley tooth count you have used and leave the other values at their defaults. Depending on the tooth count the value should be 80 steps/mm for 20T or 100 steps/mm for 16T. Also set the direction and homing direction masks correctly and enable hard and soft limits. 
+The most important thing to set is [X/Y steps per mm](https://github.com/gnea/grbl/wiki/Grbl-v1.1-Configuration#100-101-and-102--xyz-stepsmm). To calculete the correct value please use the [Prusa RepRap Calculator](https://blog.prusaprinters.org/calculator/#steppermotors). Enter the pulley tooth count you have used and leave the other values at their defaults. Depending on the tooth count the value should be 80 steps/mm for 20T or 100 steps/mm for 16T. Also set the direction and homing direction masks correctly and enable hard and soft limits. Here are my configurations for [xy](https://github.com/ghollyp/uvled/wiki/files/grblxy.cfg) machine and for [x](https://github.com/ghollyp/uvled/wiki/files/grblx.cfg) machine as an example.
 
 # More pictures
 ![IMG_3448](https://github.com/ghollyp/uvled/wiki/pictures/IMG_3448.jpg)
