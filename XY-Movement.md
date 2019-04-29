@@ -1,4 +1,12 @@
 # Mechanics
+#### Table of Contents
+* [Two axis mechanics](https://github.com/ghollyp/uvled/wiki/XY-Movement#two-axis)
+* [One axis mechanics](https://github.com/ghollyp/uvled/wiki/XY-Movement#one-axis)
+* [Electronics](https://github.com/ghollyp/uvled/wiki/XY-Movement#electronics)
+* [Grbl compilation](https://github.com/ghollyp/uvled/wiki/XY-Movement#grbl)
+* [Grbl configuration](https://github.com/ghollyp/uvled/wiki/XY-Movement#configuration)
+* [Pictures](https://github.com/ghollyp/uvled/wiki/XY-Movement#configuration)
+
 ## Two axis
 ![XY Gantry](https://github.com/ghollyp/uvled/wiki/pictures/uvled-xy-gantry-4-800.jpg)
 
