@@ -26,6 +26,7 @@ Here are some other 3d-printable parts that I have made or modified:
 * Ziptie [Y-limit-switch-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-limit-switch-ziptie.stl)
 * [Y-motor-holder](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-motor-2-support.stl)
 * [Y-belt-clamp](https://github.com/ghollyp/uvled/blob/master/stl/uvled-y-belt-clamp-22mm.stl) (may be used instead of Y-belt-holder)
+* [Arduino Uno to Raspberry Pi mount](https://www.thingiverse.com/thing:3598081) on thingiverse
 
 If you use original X-end-motor and X-end-idler parts you have to cut off (Dremel) the rings around trapezoid rods or use the modified parts. X-end-motor and Y-belt-holder must be glued together like [this](https://github.com/ghollyp/uvled/wiki/pictures/uvled-ybelt-xmotor-800.jpg). 
 
