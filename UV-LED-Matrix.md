@@ -30,17 +30,19 @@ Printable solder [stencil](https://github.com/ghollyp/uvled/blob/master/stl/uvle
 
 PCB is made for 64 LEDS with rectangular 2x4mm base and 3mm pitch in one line. Tested diodes:
 * 2mm Round top, 2x3.9mm base UV LED with 400nm wavelength and 30 degree beam angle from [ebay](https://www.ebay.com/itm/201501845986)
-* 2x3x4mm Rectangular UV LED with 390-400nm wavelength and 30 degree beam angle from [ebay](https://www.ebay.com/itm/201700236892)
+* 2x3x4mm Rectangular UV LED with 390-400nm wavelength and 30 degree beam angle from [ebay](https://www.ebay.com/itm/201700236892). 
+
+Solder stencil for [2x3x4mm Rectangular LEDs](https://github.com/ghollyp/uvled/blob/master/stl/uvled-line-3-0-stencil.stl)
 
 ## 1x64 line 2.54mm pitch
 ![1x64 line](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-254-800.jpg)
 
-PCB is made for 64 LEDS with rectangular 2x4mm base and 2.54mm (100mil) pitch in one line. Tested diodes are same as above.
+PCB is made for 64 LEDS with rectangular 2x4mm base and 2.54mm (100mil) pitch in one line. Tested diodes are same as above. Solder stencil for [2x3x4mm Rectangular LEDs](https://github.com/ghollyp/uvled/blob/master/stl/uvled-line-2-54-stencil.stl)
 
 ## 1x64 line 2.54mm pitch SMD 0805
 ![1x64 line](https://github.com/ghollyp/uvled/wiki/pictures/uvled-line-254-0805-800.jpg)
 
-PCB is made for 64 0805 SMD LEDs with 2.54mm (100mil) pitch in one line. Tested diodes are same as above. Diodes tested:
+PCB is made for 64 0805 SMD LEDs with 2.54mm (100mil) pitch in one line. Diodes tested:
 * 0805 UV LED 390-410nm wavelength from [aliexpress](https://www.aliexpress.com/item/100pcs-LOT-SMD-SMT-UV-Purple-0805-Super-bright-LED-lamp-light-2-0-1-2/32363623540.html)
 
 
