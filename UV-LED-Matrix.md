@@ -45,4 +45,4 @@ PCB is made for 64 LEDS with rectangular 2x4mm base and 2.54mm (100mil) pitch in
 PCB is made for 64 0805 SMD LEDs with 2.54mm (100mil) pitch in one line. Diodes tested:
 * 0805 UV LED 390-410nm wavelength from [aliexpress](https://www.aliexpress.com/item/100pcs-LOT-SMD-SMT-UV-Purple-0805-Super-bright-LED-lamp-light-2-0-1-2/32363623540.html)
 
-
+Solder stencil for [0805 LEDs](https://github.com/ghollyp/uvled/blob/master/stl/uvled-line-2-54-smd-stencil.stl)
