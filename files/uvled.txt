@@ -1,11 +1,86 @@
-uvled, version 1.50.732
+uvled, version 1.60.1235
 
 usage: uvled.exe [options] [filename]
 
 	filename              bitmap/font filename in png/mbm/c64 format
 
 options:
-	-f= , --font=         built-in font number, from 0 (default) to 60, ? for list
+	-f= , --font=         built-in font number from 0 to 60, '?' for list, '*' use all fonts, 'p' use proportional fonts
+
+	      I     IBM PC ROM fonts
+	      0     pc_8x8                        , 8 x 8, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      1     pc_8x14                       , 8 x 14, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      2     pc_8x16                       , 8 x 16, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      3     l2_8x8                        , 8 x 8, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      4     l2_8x14                       , 8 x 14, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      5     l2_8x16                       , 8 x 16, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+
+	      A     Atari fonts
+	      6     atascii                       , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced
+	      7     Atari_ST_character_set_8x8    , 8 x 8, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
+	      8     Atari_ST_character_set_8x16   , 8 x 16, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced, default font
+
+	      C     Commodore C64 fonts
+	      9     ahoy_art_deco                 , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      10    c64_5x5                       , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z,  - , monospaced, needs translate
+	      11    c64_lower                     , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      12    demo_maker_a                  , 8 x 8, 91 chars 0 ~ 90, 0-9, A-Z, a-z, monospaced, needs translate
+	      13    intro_architect_19            , 8 x 8, 64 chars 0 ~ 63, 0-9, A-Z,  - , monospaced, needs translate
+	      14    lady_tut                      , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      15    pica                          , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      16    quadrotext                    , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      17    r2_d2                         , 8 x 8, 96 chars 0 ~ 95, 0-9, A-Z, a-z, monospaced, needs translate
+	      18    scrap_writer_iii_22           , 8 x 8, 64 chars 0 ~ 63, 0-9, A-Z,  - , monospaced, needs translate
+	      19    script                        , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      20    script_b                      , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      21    textmaster_plus_extrastar     , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      22    textmaster_plus_startext      , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+	      23    tll                           , 8 x 8, 60 chars 0 ~ 59, 0-9, A-Z,  - , monospaced, needs translate
+	      24    zdemo                         , 8 x 8, 128 chars 0 ~ 127, 0-9, A-Z, a-z, monospaced, needs translate
+
+	      S     Sinclair fonts
+	      25    ZX_Spectrum                   , 8 x 8, 112 chars 32 ~ 143, 0-9, A-Z, a-z, monospaced
+	      26    ZX80                          , 8 x 8, 64 chars 0 ~ 63, 0-9, A-Z, a-z, monospaced
+
+	      D    Dafont pixel/bitmap fonts
+	      27    bm_corrode                    , 11 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      28    bm_anticorrode                , 11 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      29    britannic_bold                , 14 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      30    cyrillic_pixel_7              , 16 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      31    i_pixel_u                     , 14 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      32    mini_kaliber_o                , 12 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      33    mini_kaliber_s                , 12 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      34    motorola_screentype           , 10 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      35    pixelite                      , 17 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      36    proxy                         , 14 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      37    haiku                         , 14 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      38    roja                          , 13 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      39    power_pixel_7                 , 14 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+	      40    setback                       , 15 x 16, 96 chars 32 ~ 127, 0-9, A-Z, a-z, proportional
+
+	      U     UTFT fonts
+	      41    sinclair_s                    , 8 x 8, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      42    sinclair_m                    , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      43    arial_bold                    , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      44    arial_normal                  , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      45    retro                         , 8 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      46    big                           , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      47    hallfetica                    , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      48    swiss_outline                 , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      49    franklingothic                , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      50    nadianne                      , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      51    symbols                       , 16 x 16, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      52    grotesk                       , 16 x 32, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      53    grotesk_bold                  , 16 x 32, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+	      54    ocr_a_extended                , 16 x 24, 95 chars 32 ~ 126, 0-9, A-Z, a-z, monospaced
+
+	      M     Misc fonts
+	      55    compact_9x16                  , 9 x 16, 97 chars 32 ~ 128, 0-9, A-Z, a-z, proportional
+	      56    small_6x8                     , 6 x 8, 97 chars 32 ~ 128, 0-9, A-Z, a-z, proportional
+	      57    terminal_7x8                  , 7 x 8, 224 chars 32 ~ 255, 0-9, A-Z, a-z, proportional
+	      58    keyboard_7x8                  , 7 x 8, 224 chars 32 ~ 255, 0-9, A-Z, a-z, proportional
+	      59    space_invaders                , 16 x 8, 10 chars 48 ~ 57,  - ,  - ,  - , monospaced, needs translate
+	      60    pf_8x16                       , 8 x 16, 256 chars 0 ~ 255, 0-9, A-Z, a-z, monospaced
 
 	-lf , --load          load font from a .png bitmap/.64c commodore 64 font/.fnt pc font/.mbm file
 	-sf , --save          save loaded/converted font to .mbm file
@@ -19,8 +94,9 @@ options:
 	-pi                   load from .png invert
 	-pg=                  load from .png convert gray from 0 red, 1 green, 2 blue, 3 average, 4 weighted sum (default)
 	-dt                   don't translate alpha numeric characters
-	-rfl, --rfccw         rotate built-in font 90 degrees left (ccw)
-	-rfr, --rfcw          rotate built-in font 90 degrees right (cw)
+	-rfl, --rfccw         rotate built-in monospace font 90 degrees left (ccw)
+	-rfr, --rfcw          rotate built-in monospace font 90 degrees right (cw)
+	-m2p, --mono2prop     convert built-in monospace font to proportional
 	-fm=                  font magnify factor XY decimal, X width multiplier, Y height multiplier (default is 22 for width*2, height*2)
 	-ml=                  add margin from left in pixels (default is 0)
 	-mt=                  add margin from top in pixels (default is 0)
@@ -31,25 +107,48 @@ options:
 	-bc , --bmp-cr        bitmap create (as .png) from text/font/fill (without exposure)
 	-bw=, --bwidth=       bitmap width in pixels (default is panel/grbl width)
 	-bh=, --bheight=      bitmap height in pixels (default is panel/grbl height)
-	-bf=, --foreground=   bitmap foreground from 0 to 255 (default is 255 0xFF)
-	-bb=, --background=   bitmap background from 0 to 255 for solid fill (default is 0), from 256 to 266 for fill pattern, ? for list
+	-bd=, --bmp-draw=     bitmap draw (font) from 0 to 255 (default is 255 0xFF)
+	-bb=, --bmp-back=     bitmap background (fill) from 0 to 255 for solid fill (default is 0), from 256 to 267 for patterns, '?' for list
+	    256     diagonal gradient
+	    257     horizontal gradient
+	    258     vertical gradient
+	    259     horizontal matrix pattern
+	    260     vertical matrix pattern
+	    261     horizontal icicles
+	    262     vertical icicles
+	    263     random noise
+	    264     stars
+	    265     plasma 2
+	    266     plasma 4
+	    267     frame
 	-fo , --fill-only     fill background only, no text/font, panel width x panel height
 	-ff=, --fill-from=    fill (gradient/random) from value (default is 0)
 	-ft=, --fill-to=      fill (gradient/random) to (value-1) (default is 128 0x80)
 	-fp=, --fill-param=   additional fill parameter, for example count (default is 0)
+	-bf=, --bmp-filt=     bitmap filter number from 0 to 14, '?' for list, '*' use all filters
+	    0       none (default)       [0 0 0  0 1 0  0 0 0]
+	    1       box blur             [1 1 1  1 1 1  1 1 1]
+	    2       gauss blur 1         [0 1 0  1 4 1  0 1 0]
+	    3       gauss blur 2         [1 2 1  2 4 2  1 2 1]
+	    4       antialias            [0 1 0  1 2 1  0 1 0]
+	    5       motion blur          [1 0 0  0 1 0  0 0 1]
+	    6       sharpen              [0 -1 0  -1 5 -1  0 -1 0]
+	    7       sharpen more         [-1 -1 -1  -1 9 -1  -1 -1 -1]
+	    8       edge enhance         [0 0 0  -1 1 0  0 0 0]
+	    9       edge detect          [0 1 0  1 -4 1  0 1 0]
+	    10      outline              [-1 -1 -1  -1 8 -1  -1 -1 -1]
+	    11      emboss               [-2 -1 0  -1 1 1  0 1 2]
+	    12      custom               [4 0 0  0 2 0  0 0 1]
+	    13      shadow
+	    14      shadows
+	    15      contour
+	-nn , --no-norm       no filter result normalization
+	-ee , --edge-extend   filter edge handling: use image extend instead of backround (default)
 	-and, --and           and text to bitmap background
-	-aa                   'antialias' font edges (by default off)
-	-ad=                  antialias divider 2..4 (default is 2)
-	-af                   use all built-in fonts
-	-pf                   use proportional fonts
 	-32                   use height 32 fonts
 	-16                   use height 16 fonts
 	-14                   use height 14 fonts
 	-8                    use height 8 fonts
-	-pc , --ibmpc         use IBM PC fonts
-	-at , --atari         use Atari PC fonts
-	-c64, --commodore     use Commodore C64 fonts
-	-zx , --sinclair      use Sinclair fonts
 
 	-s= , --string=       string/text for exposure/bitmap, can use url enconding %00-%FF
 	-t= , --time=         exposure time in seconds (default is 60)
@@ -101,17 +200,32 @@ options:
 	-tst, --test          run device test, (fill and corners)
 	-sil, --silent        no bell/beep after exposure
 
-	-H  , --help          display verbose usage with fonts/fill patterns
-	-h                    display short usage without fonts/fill patterns
-	-?                    display short usage without fonts/fill patterns
+	-h  , --help          display verbose usage with fonts/fill patterns/filters
+	-?                    display short usage w/o fonts/fill patterns/filters
 
 examples:
-	./uvled.out -b -af				generate all fonts to bitmaps (./png/font_??_*.png)
-	./uvled.out -pr -c64					print C64 fonts to files (./txt/font_??_*.txt)
-	./uvled.out -b					generate default font 0 to bitmap (./png/font_00_pf_8x16.png)
-	./uvled.out -bmp -s=Hello%20World! -font=1		create bitmap with text 'Hello World!' using font 1
-	./uvled.out -r0 -s=Hello -t=45			45 seconds exposure of text 'Hello' using default font 0 on 16x16 matrix
-	./uvled.out -pw=16 -pw=80mm -ph=16 -ph=80mm			defines 16x16 pixel panel of 80x80 mm
-	./uvled.out -lf space_invaders.png -ew=16 -eh=8 -sf -fe=0x30		load font from space_invaders.png, entry width = 16, entry height = 8, first entry = 0x30 (48), save as *.mbm
-	./uvled.out -fo -bw=80 -bh=64 -bb=264 -fp=200 -ff=64 -ft=255		create bitmap 80x64 with stars background, 200 random stars, from 64 to 255, save as .png
+	./uvled.out -bc -f=*
+			      generate all fonts to bitmaps (./png/font_??_*.png)
+	./uvled.out -pr -f=c
+			      print C64 fonts to files (./txt/font_??_*.txt)
+	./uvled.out -bc
+			      generate default font 0 to bitmap (./png/font_00_pf_8x16.png)
+	./uvled.out -bc -s=Hello%20World! -f=1
+			      create bitmap with text 'Hello World!' using font 1
+	./uvled.out -r0 -s=Hello -t=45
+			      45 seconds exposure of text 'Hello' using default font, on rev0 16x16 matrix
+	./uvled.out -pw=16 -pw=80mm -ph=16 -ph=80mm
+			      defines 16x16 pixel panel of 80x80 mm
+	./uvled.out -lf space_invaders.png -ew=16 -eh=8 -sf -fe=0x30
+			      load font from space_invaders.png, entry width = 16, entry height = 8, first entry = 0x30 (48), save as *.mbm
+	./uvled.out -fo -bw=80 -bh=64 -bb=264 -fp=200 -ff=64 -ft=255
+			      create bitmap 80x64 with stars background, 200 random stars, from 64 to 255, save as .png
+
+fonts thanks to:
+	https://en.wikipedia.org/wiki/ATASCII
+	https://en.wikipedia.org/wiki/Atari_ST_character_set
+	http://kofler.dot.at/c64/
+	https://en.wikipedia.org/wiki/ZX_Spectrum_character_set
+	http://www.dafont.com/
+	http://www.rinkydinkelectronics.com/r_fonts.php
 
