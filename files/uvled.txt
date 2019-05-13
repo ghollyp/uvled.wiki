@@ -1,4 +1,4 @@
-uvled, version 1.60.1235
+uvled, version 1.86.1372
 
 usage: uvled.exe [options] [filename]
 
@@ -108,7 +108,7 @@ options:
 	-bw=, --bwidth=       bitmap width in pixels (default is panel/grbl width)
 	-bh=, --bheight=      bitmap height in pixels (default is panel/grbl height)
 	-bd=, --bmp-draw=     bitmap draw (font) from 0 to 255 (default is 255 0xFF)
-	-bb=, --bmp-back=     bitmap background (fill) from 0 to 255 for solid fill (default is 0), from 256 to 267 for patterns, '?' for list
+	-bb=, --bmp-back=     bitmap background (fill) from 0 to 255 for solid fill (default is 0), from 256 to 268 for patterns, '?' for list
 	    256     diagonal gradient
 	    257     horizontal gradient
 	    258     vertical gradient
@@ -118,14 +118,18 @@ options:
 	    262     vertical icicles
 	    263     random noise
 	    264     stars
-	    265     plasma 2
-	    266     plasma 4
-	    267     frame
+	    265     plasma 1
+	    266     plasma 2
+	    267     chilewich
+	    268     frame
 	-fo , --fill-only     fill background only, no text/font, panel width x panel height
-	-ff=, --fill-from=    fill (gradient/random) from value (default is 0)
-	-ft=, --fill-to=      fill (gradient/random) to (value-1) (default is 128 0x80)
-	-fp=, --fill-param=   additional fill parameter, for example count (default is 0)
-	-bf=, --bmp-filt=     bitmap filter number from 0 to 14, '?' for list, '*' use all filters
+	-ff=, --fill-from=    fill pattern from value (gradient/random, default is 0)
+	-ft=, --fill-to=      fill pattern to (value-1) (gradient/random, default is 128 0x80)
+	-fp=, --fill-param=   fill pattern parameter (default is 0)
+	-fc=, --fill-count=   fill pattern count (default is for stars 100, for plasma 1, other 0)
+	-p1=, --plasma1=      plasma 1 fill parameters from_x,from_y,inc_x,inc_y,[incp_x,incp_y,count]
+	-p2=, --plasma2=      plasma 2 fill parameters from_x1,from_y1,from_x1,from_y1,inc_x1,inc_y1,inc_x2,inc_y2,[incp_x1,incp_y1,incp_x2,incp_y2,count]
+	-bf=, --bmp-filter=   bitmap filter number from 0 to 14, '?' for list, '*' use all filters
 	    0       none (default)       [0 0 0  0 1 0  0 0 0]
 	    1       box blur             [1 1 1  1 1 1  1 1 1]
 	    2       gauss blur 1         [0 1 0  1 4 1  0 1 0]
@@ -142,8 +146,10 @@ options:
 	    13      shadow
 	    14      shadows
 	    15      contour
-	-nn , --no-norm       no filter result normalization
+	-nn , --no-norm       no filter normalization
 	-ee , --edge-extend   filter edge handling: use image extend instead of backround (default)
+	-fd=, --filter-div=   filter (convolution matrix, contour) divisor
+	-fb=, --filter-bias=  filter (convolution matrix) bias
 	-and, --and           and text to bitmap background
 	-32                   use height 32 fonts
 	-16                   use height 16 fonts
@@ -161,14 +167,18 @@ options:
 	-rol, --rotccw        rotate entire text 90 degrees left (ccw)
 	-ror, --rotcw         rotate entire text 90 degrees right (cw)
 
-	-r0 , --m16r0         16x16 matrix of 3mm leds rev0 (pw=16, ph=16, pw=80mm, ph=80mm, rr, rc), default
-	-r1 , --m16r1         16x16 matrix of 3mm leds rev1 (pw = 16, ph = 16, pw = 80mm, ph = 80mm)
-	-l25, --l64p254       1x64 line of 2mm leds 2.54mm pitch (pw = 1, ph = 64, pw = 2.54mm, ph = 162.56mm)
-	-l3 , --l64p3         1x64 line of 2mm leds 3mm pitch (pw = 1, ph = 64, pw = 3mm, ph = 192mm)
-	-l4 , --l64p4         1x64 line of 3mm leds 1mm pitch (pw = 1, ph = 64, pw = 4mm, ph = 162.56mm)
-	-m8                   8x8 matrix of 5mm leds 7.62mm pitch (pw = 8, ph = 8, pw = 60mm, ph = 60mm)
-	-pw=, --pwidth=       led panel width in pixels / mm (-pw=80mm) (default is 16/80mm)
-	-ph=, --pheight=      led panel height in pixels / mm (-ph=80mm) (default is 16/80mm)
+	-p= , --panel=        built-in led panel number from 0 to 6, '?' for list, (default is 0)
+	    0       16 x 16 leds,  80.00 x  80.00 mm, 5.00 x 5.00 mm pitch, flags 00000003 -- rr rc
+	    1       16 x 16 leds,  80.00 x  80.00 mm, 5.00 x 5.00 mm pitch, flags 00000000 -- -- --
+	    2        8 x  8 leds,  60.96 x  60.96 mm, 7.62 x 7.62 mm pitch, flags 00000000 -- -- --
+	    3        1 x 64 leds,   3.00 x 192.00 mm, 3.00 x 3.00 mm pitch, flags 00000000 -- -- --
+	    4        1 x 64 leds,   4.00 x 192.00 mm, 4.00 x 3.00 mm pitch, flags 00000000 -- -- --
+	    5        1 x 64 leds,   2.54 x 162.56 mm, 2.54 x 2.54 mm pitch, flags 00000000 -- -- --
+	    6        1 x 64 leds,   4.00 x 162.56 mm, 4.00 x 2.54 mm pitch, flags 00000000 -- -- --
+	-pw=, --pwidth=       led panel width in pixels / mm (-pw=80mm)
+	-ph=, --pheight=      led panel height in pixels / mm (-ph=80mm)
+	-px=, --pitch-x=      led panel x/horizontal pitch in mm
+	-py=, --pitch-y=      led panel y/vertical pitch in mm
 	-rc                   reverse column order within one device
 	-rr                   reverse row order within one device
 	-fh                   flip horizontal whole panel
@@ -191,7 +201,13 @@ options:
 	-g? , --grbl-state    read grbl machine state
 	-gz , --grbl-zero     set machine zero for G54
 	-g0 , --grbl-x0y0     rapid move to x=0, y=0
-	-g  , --grbl          enable grbl for exposure
+	-g= , --grbl=         enable grbl and use built-in dimensions from 0 to 2, '?' for list, (default is 0)
+	    0       230.00 x 320.00 mm, 46 x 64 dots
+	    1       244.00 x 192.00 mm, 48 x 38 dots
+	    2       244.00 x 162.56 mm, 48 x 32 dots
+	            with current panel 16 x 16 leds,  80.00 x  80.00 mm, 5.00 x 5.00 mm pitch
+	-g  , --grbl          enable grbl for exposure with default dimensions
+	-dp , --dis-partial   disable partial movement/exposure
 
 	-sc , --scroll        scroll font/text/bitmap on the led panel
 	-pr=, --print=        print text/font to console with config string O[S][R][I][N]
