@@ -73,7 +73,7 @@ Please follow the instructions online (for example [here](http://www.zyltech.com
 [Grbl](https://github.com/gnea/grbl/wiki) is free open source firmware for [ATmega328](https://www.microchip.com/wwwproducts/en/ATmega328) Arduino boards that translates [gcode](https://en.wikipedia.org/wiki/G-code) on the serial input to signals that control stepper motor drivers. Please follow the [compilation](https://github.com/gnea/grbl/wiki/Compiling-Grbl) instructions via [Arduino IDE](https://www.arduino.cc/en/Main/Software). 
 
 ## Changes in config.h
-We will need to make two compile-time configuration changes in the grbl source code. Make sure that you **do the changes in the Arduino library folder**.
+We will need to make two compile-time configuration changes in the grbl source code. Make sure that you **do the changes in the Arduino library folder**. (for example \Users\You\Documents\Arduino\libraries\grbl)
 
 ### First change
 Uncomment line:
