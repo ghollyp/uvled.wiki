@@ -10,3 +10,5 @@ In order to place the matrix precisely on the paper I have built simple XY gantr
 
 ## Video
 [![Video](http://img.youtube.com/vi/WYwF4qghXoo/0.jpg)](http://www.youtube.com/watch?v=WYwF4qghXoo "Cyanotype with UV LED Matrix - click to watch")
+
+# See us on Maker Faire Prague 2019
